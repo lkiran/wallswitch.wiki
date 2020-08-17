@@ -1,0 +1,1 @@
+ docker run -d --hostname my-rabbit --name some-rabbit -p 15672:15672 -p 1883:1883 rabbitmq:3-management
